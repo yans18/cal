@@ -1,0 +1,296 @@
+public class Aa {
+
+    public static void main(String[] args) {
+         int x=10;
+         int y =20;
+         int z = x + y;
+         System.out.println(z);
+    }
+}
+-------------------------------
+public class Aa {
+
+    public static void main(String[] args) {
+         int x = 0x34; // hexadecimal
+         int y = 0x3ef; // hexadecimal
+         int z = x-y;
+         System.out.println(z);
+
+    }
+}
+-----------------------
+public class Aa {
+
+    public static void main(String[] args) {
+         float f = 6.28F;
+         int y = 0x3ef; // hexadecimal
+         float z = f+y;
+         System.out.println(z);
+
+    }
+}
+------------------------------------
+public class Aa {
+
+    public static void main(String[] args) {
+         int x = 12;
+        int y = 2 * x;
+        System.out.println(y);
+        int z = (y - x) % 5;
+        System.out.println(z);
+        final float pi = 3.1415F;
+        float f = pi / 0.62F;
+        System.out.println(f);
+    }
+}
+-------------------------------------------
+public class Aa {
+
+    public static void main(String[] args) {
+       int x = 12;
+        x += 5; // x = x + 5
+      System.out.println(x);
+      x *= 2; // x = x * 2
+      System.out.println(x);
+
+    }
+}
+------------------------------------
+public class Aa {
+
+    public static void main(String[] args) {
+      int x =14; int y=15;
+       System.out.println(x++); // printed and then incremented
+       System.out.println(x);
+       System.out.println(++y); // incremented and then printed
+       System.out.println(y);
+    }
+}
+----------------------------------------
+public class Aa {
+
+    public static void main(String[] args) {
+      int x = 12,y = 33;
+      System.out.println(x < y);
+      System.out.println(x != y - 21);
+      boolean test = x >= 10;
+      System.out.println(test);
+    }
+}
+--------------------------------
+==============
+If Statement
+===============
+
+
+
+
+
+
+
+
+
+    public static void main(String[] args) {
+         int i = 5;
+        if (i<6)
+            System.out.println( i);
+       
+    }
+
+
+
+
+
+
+
+
+
+-----------------------------------------
+   public static void main(String[] args) {
+         int i = 10;
+        if (i<6)
+            System.out.println( "Less than");
+       else
+            System.out.println( "grater  than");
+    }
+
+----------------------------------------------
+
+               int i=88;
+                if (i>=50)
+                    System.out.println("pass");
+                else
+                    System.out.println("Faile");
+
+---------------------------------------------------
+
+public static void main(String[] args) {
+                int i=87;
+                if (i>=90)
+                    System.out.println("ُExalint");
+                else if(i>=80)
+                    System.out.println("Very good");
+                else if(i>=70)
+                    System.out.println("Good");
+                else if(i>=60)
+                    System.out.println("ِAvrage");
+                else if(i>=50)
+                    System.out.println("Pass");
+                else 
+                    System.out.println("Fail");
+                 
+                    
+        }
+
+
+
+
+
+
+
+-----------------------------------------
+
+       int i = 10;
+        if (i<6)
+            System.out.println( "Mohammed");
+        else if(i>=10)
+            System.out.println( "Ali");
+        else
+            System.out.println("Ahmed");
+
+
+
+------------------------------
+==============
+Swich case
+============
+      int i = 30;
+                switch (i){
+                case 5:
+                  System.out.println("it is 5");
+                  break;
+                case 10:
+                System.out.println("it is 10");
+                break;
+                case 15:
+                System.out.println("it is 15");
+                break;
+                case 20:
+                System.out.println("it is 20");
+                break;
+                case 25:
+                System.out.println("it is 25");
+                break;
+                default:
+                System.out.println( "There is no number");
+
+
+
+
+
+
+
+
+----------------------------------
+================
+//Loops in Java
+================
+ public static void main(String[] args) {
+         int num = 5;
+        do {
+            System.out.println("Number: " + num);
+            num++;
+        } while (num < 5); // This will still print "Number: 5" once
+    }
+-------------------------
+public static void main(String[] args) {
+        for (int i = 0; i < 5; i++) {
+            System.out.println("Iteration " + i);
+        }
+    }
+----------------------------
+ public static void main(String[] args) {
+        int count = 0;
+        while (count < 3) {
+            System.out.println("Count: " + count);
+            count++;
+    }
+    }
+----------------------------------------
+==========
+Array
+==========
+int[] age; 
+        age = new int[3];
+
+        age[0] = 12;
+        age[1] = 4;
+        age[2] = 5;
+
+            System.out.print(age[0]);  
+-------------------------------------------
+  int[] age = new int[3];
+
+        age[0] = 12;
+        age[1] = 4;
+        age[2] = 5;
+
+            System.out.print(age[0]); 
+
+-------------------------------------
+public static void main(String[] args) {
+               String []a={"Alic","Bob","Charle"};
+            
+                System.out.println(a[1]);
+----------------------------------------------
+ 
+
+int arr[] = {40, 55, 63, 17, 22};
+
+        for (int i = 0; i < arr.length; i++)
+            System.out.print(arr[i] + " "); 
+
+-----------------------------------------------
+
+===============
+For each with array
+===============
+public static void main(String[] args) {
+           String a[] ={"Alic","Bob","Charle"};
+            for (String x :a){
+                System.out.println(x);
+           
+        }
+------------------------------------------------
+public static void main(String[] args) {   
+String a[]={"Alic","Bob","Charle"};
+            for (String x :a){
+                System.out.println(x.length());
+
+---------------------------
+
+public static void main(String[] args) {
+            int [] a={2,3,4,5,6,7,8,9};
+            for (int x :a){
+                System.out.println(x);       
+                    
+        }
+------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
